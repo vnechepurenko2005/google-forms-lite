@@ -34,7 +34,7 @@ This project was created as a Trainee Front-End Developer Test Task.
 
 ## 📁 Project Structure
 
-\`\`\`text
+```text
 google-forms-lite/
 ├── client/                 # React frontend application
 │   ├── src/
@@ -47,7 +47,7 @@ google-forms-lite/
 │   ├── index.ts            # Apollo Server setup and schema/resolvers
 │   └── package.json
 └── package.json            # Root configuration for npm workspaces
-\`\`\`
+```
 
 ## 🛠️ Getting Started
 
@@ -59,17 +59,17 @@ google-forms-lite/
 
 Clone the repository and install dependencies for the entire monorepo from the root folder:
 
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
 ### 2. Running Locally
 
 You can start both the React client and the Apollo GraphQL server concurrently with a single command from the root directory:
 
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 * **Front-End Client**: [http://localhost:5173](http://localhost:5173)
 * **GraphQL Playground**: [http://localhost:4000](http://localhost:4000)
@@ -78,9 +78,9 @@ npm run dev
 
 If you modify the GraphQL schema in `server/index.ts` or add new queries in `client/src/graphql/*.graphql`, make sure the server is running (`npm run dev`), open a new terminal, and run:
 
-\`\`\`bash
+```bash
 npm run generate --workspace=client
-\`\`\`
+```
 
 This will update the `generatedApi.ts` file with the latest types and hooks.
 
